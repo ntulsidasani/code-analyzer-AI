@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Code Analyzer AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-name">Code Analyzer <em>AI</em></span>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn active" data-lang="javascript">JavaScript</button>
+      <button class="lang-btn" data-lang="python">Python</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="editor-pane">
+      <div class="pane-header">
+        <span>Your code</span>
+        <button id="analyzeBtn" class="primary-btn">Analyze</button>
+      </div>
+      <textarea id="codeInput" spellcheck="false" placeholder="Paste your code here..."></textarea>
+
+      <div class="pane-header issues-header">
+        <span>Findings</span>
+        <span id="issueCount" class="issue-count">0</span>
+      </div>
+      <div id="issuesList" class="issues-list">
+        <p class="empty-state">Run "Analyze" to see static analysis results here.</p>
+      </div>
+    </section>
+
+    <section class="chat-pane">
+      <div class="pane-header">
+        <span>Ask the reviewer</span>
+      </div>
+      <div id="chatLog" class="chat-log">
+        <div class="chat-msg chat-msg--ai">
+          <span class="chat-tag">reviewer</span>
+          <p>Paste some code and hit <strong>Analyze</strong> — I'll flag issues and you can ask me anything about improving it.</p>
+        </div>
+      </div>
+      <form id="chatForm" class="chat-input-row">
+        <input id="chatInput" type="text" placeholder="e.g. how can I make this more efficient?" autocomplete="off" />
+        <button type="submit" class="primary-btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

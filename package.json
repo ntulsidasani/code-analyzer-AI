@@ -1,0 +1,18 @@
+{
+  "name": "code-analyzer-ai",
+  "version": "1.0.0",
+  "description": "Static analysis + AI-powered code review chatbox for JS and Python",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "eslint": "^8.57.0",
+    "express": "^4.19.2"
+  }
+}
